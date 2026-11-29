@@ -4,11 +4,11 @@
   "description": "A small graph database built from scratch in C++, from the bytes on disk to the query language, heading towards a knowledge graph.",
   "cover": "https://smollergraph.nenuadrian.com/cover.webp?v=71113bfdbb",
   "url": "https://smollergraph.nenuadrian.com/",
-  "episodes": 20,
-  "hours": 8.7,
+  "episodes": 21,
+  "hours": 9.1,
   "latest": {
-    "title": "Packaging a C++ library for CMake FetchContent",
-    "url": "https://smollergraph.nenuadrian.com/ep020-a-library/",
-    "thumb": "https://smollergraph.nenuadrian.com/thumbs/ep020-a-library.webp"
+    "title": "Cross-platform C++ releases with GitHub Actions",
+    "url": "https://smollergraph.nenuadrian.com/ep021-downloads/",
+    "thumb": "https://smollergraph.nenuadrian.com/thumbs/ep021-downloads.webp"
   }
 }
