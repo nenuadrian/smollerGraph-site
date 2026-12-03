@@ -1,7 +1,7 @@
 {
   "name": "smollerGraph",
   "title": "Building smollerGraph: A Graph Database from Scratch",
-  "description": "A small graph database built from scratch in C++, from the bytes on disk to the query language, heading towards a knowledge graph.",
+  "description": "A series where I build a small graph database from scratch in C++, from how it keeps a graph on disk up to its query language, heading towards a knowledge graph.",
   "cover": "https://smollergraph.nenuadrian.com/cover.webp?v=71113bfdbb",
   "url": "https://smollergraph.nenuadrian.com/",
   "episodes": 21,
